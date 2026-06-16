@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{29b5ef6c-ac59-487d-bba5-2aadcb55052c}</ProjectGuid>
+    <RootNamespace>studyC</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="1-3 hello world.cpp" />
+    <ClCompile Include="1-4 变量.cpp" />
+    <ClCompile Include="1-5常量.cpp" />
+    <ClCompile Include="1-7标识符命名规则.cpp" />
+    <ClCompile Include="2-1 整型.cpp" />
+    <ClCompile Include="2-2 sizeof关键字.cpp" />
+    <ClCompile Include="2-3实型（浮点型）.cpp" />
+    <ClCompile Include="2-4 字符型.cpp" />
+    <ClCompile Include="2-5 转义字符.cpp" />
+    <ClCompile Include="2-6 字符串型.cpp" />
+    <ClCompile Include="2-7 布尔类型 bool.cpp" />
+    <ClCompile Include="2-8 数据的输入.cpp" />
+    <ClCompile Include="3-1 算术运算符.cpp" />
+    <ClCompile Include="3-1-1 算术运算符-取模运算.cpp" />
+    <ClCompile Include="3-1-2 前置后置递增运算.cpp" />
+    <ClCompile Include="3-1-3 前置后置递减运算.cpp" />
+    <ClCompile Include="3-2赋值运算符.cpp" />
+    <ClCompile Include="3-4-1逻辑运算符-非.cpp" />
+    <ClCompile Include="3-4-2逻辑运算符-与.cpp" />
+    <ClCompile Include="3-4-3逻辑运算符-或.cpp" />
+    <ClCompile Include="4-1-1-2选择结构-多行if语句.cpp" />
+    <ClCompile Include="4-1-1-3选择结构-多条件的if语句.cpp" />
+    <ClCompile Include="4-1-1-4选择结构-嵌套if语句.cpp" />
+    <ClCompile Include="4-1-1-5选择结构-练习题.cpp" />
+    <ClCompile Include="4-1-2选择结构-三目运算符.cpp" />
+    <ClCompile Include="4-1-3选择结构-switch语句.cpp" />
+    <ClCompile Include="4-1-1-1选择结构-单行if语句.cpp" />
+    <ClCompile Include="4-3-2跳转语句-continue语句.cpp" />
+    <ClCompile Include="4-3-3跳转语句-goto语句.cpp" />
+    <ClCompile Include="4-2-1-1循环结构-while循环语句.cpp" />
+    <ClCompile Include="4-2-1-2循环结构-while循环练习题.cpp" />
+    <ClCompile Include="4-2-2-1do while 循环语句.cpp" />
+    <ClCompile Include="4-2-2-2循环语句案例-水仙花数.cpp" />
+    <ClCompile Include="4-2-3-1 for循环语句.cpp" />
+    <ClCompile Include="4-2-3-2 循环结构案例-敲桌子.cpp" />
+    <ClCompile Include="4-2-4-1嵌套循环.cpp" />
+    <ClCompile Include="4-2-4-2嵌套循环练习-乘法口诀表.cpp" />
+    <ClCompile Include="4-3-1跳转语句-break语句.cpp" />
+    <ClCompile Include="5-2-1一维数组定义方式.cpp" />
+    <ClCompile Include="5-2-2-1一维数组的案例-五只小猪找最重.cpp" />
+    <ClCompile Include="5-2-2-2一维数组的案例-数组元素逆置.cpp" />
+    <ClCompile Include="5-2-2-3一维数组-冒泡排序.cpp" />
+    <ClCompile Include="5-2-2一维数组数组名.cpp" />
+    <ClCompile Include="5-3-1 二维数组定义方式.cpp" />
+    <ClCompile Include="5-3-2二维数组数组名.cpp" />
+    <ClCompile Include="5-3-3二维数组应用案例-考试成绩统计.cpp" />
+    <ClCompile Include="6-2函数的定义.cpp" />
+    <ClCompile Include="6-3函数的调用.cpp" />
+    <ClCompile Include="6-4值传递.cpp" />
+    <ClCompile Include="6-5函数的常见类型.cpp" />
+    <ClCompile Include="6-6函数的声明.cpp" />
+    <ClCompile Include="6-7函数的分文件编写.cpp" />
+    <ClCompile Include="7-2指针的定义和使用.cpp" />
+    <ClCompile Include="7-3指针所占的内存空间.cpp" />
+    <ClCompile Include="7-4-1空指针.cpp" />
+    <ClCompile Include="7-4-2野指针.cpp" />
+    <ClCompile Include="7-5const修饰指针.cpp" />
+    <ClCompile Include="7-6指针和数组.cpp" />
+    <ClCompile Include="7-7指针和函数.cpp" />
+    <ClCompile Include="7-8指针、数组、函数案例.cpp" />
+    <ClCompile Include="8-2结构体定义和使用.cpp" />
+    <ClCompile Include="8-3结构体数组.cpp" />
+    <ClCompile Include="8-4结构体指针.cpp" />
+    <ClCompile Include="8-5结构体嵌套结构体.cpp" />
+    <ClCompile Include="8-6结构体做函数参数.cpp" />
+    <ClCompile Include="8-7结构体中const使用场景.cpp" />
+    <ClCompile Include="8-8-1结构体案例1.cpp" />
+    <ClCompile Include="8-8-2结构体案例2.cpp" />
+    <ClCompile Include="swap.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="swap.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

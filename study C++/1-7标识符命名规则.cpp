@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+//标识符命名规则
+//1、标识符不能是关键字
+//2、标识符只能由字母、数字、下划线组成
+//3、第一个字符必须为字母或下划线
+//4、标识符中字母区分大小写
+
+int main4()
+{
+	int num1 = 10;
+
+	int num2 = 20;
+	int sum = num1 + num2;
+	cout << num1 << endl;
+	cout << num2 << endl;
+	cout << sum << endl;
+	system("pause");
+
+	return 0;
+}
